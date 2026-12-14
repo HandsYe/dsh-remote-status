@@ -1,6 +1,6 @@
 {
   "name": "dsh-remote-status",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Local/remote status chip for the DeepSeek Harness sidebar; follows the currently visible session (本地 / 远程 · 机器名) and never modifies workspace titles.",
   "license": "MIT",
   "author": "HandsYe <HandsYe@users.noreply.github.com>",
@@ -36,9 +36,12 @@
       "platform": "web"
     }
   },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
   "peerDependencies": {
-    "@deepseek-ai/dsh-host-webserver": "^0.1.0-rc.6 || ^0.2.0-rc.2",
-    "@deepseek-ai/dsh-client-ui-renderer": "^0.1.2-rc.1 || ^0.2.0-rc.2"
+    "@deepseek-ai/dsh-host-webserver": "^0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "^0.3.0-rc.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-host-webserver": {
